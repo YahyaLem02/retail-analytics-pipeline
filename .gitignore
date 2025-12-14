@@ -1,0 +1,57 @@
+# Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Data files
+data/raw/*.csv
+data/processed/
+data/output/
+*.parquet
+
+# Power BI
+*.pbix
+powerbi/data/*.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*_temporary/
+_temporary/
+_SUCCESS
